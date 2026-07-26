@@ -63,6 +63,9 @@
                   evaluated.config.systemd.services.labdiscoveryengine-worker.serviceConfig.ExecStart;
               }
             );
+          service = pkgs.callPackage ./nix/service-test.nix {
+            inherit (self) nixosModules;
+          };
         }
       );
 
