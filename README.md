@@ -29,6 +29,20 @@ profiles, x86-64 build evidence, lifecycle assurance, Fediversity integration,
 equipment-gateway work, hardware tests, and independent reproduction remain
 future work.
 
+## Running the feasibility checks
+
+Use an `aarch64-linux` or `x86_64-linux` host with Nix:
+
+```console
+./scripts/run-feasibility.sh
+```
+
+The runner builds the native LDE package, evaluates the NixOS module, boots
+the disposable service test, runs the native flake checks, and evaluates the
+x86-64 derivation. On Linux without `/dev/kvm`, it can use passwordless `sudo`
+for a command-scoped Nix feature override and QEMU TCG fallback; it does not
+change the global Nix configuration.
+
 ## Independence
 
 The project is not an official NixOS or Fediversity project. Its outputs are
