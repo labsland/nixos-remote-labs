@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+
 {
   description = "Reproducible NixOS infrastructure for remote laboratories";
 
