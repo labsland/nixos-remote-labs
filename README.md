@@ -43,6 +43,10 @@ x86-64 derivation. On Linux without `/dev/kvm`, it can use passwordless `sudo`
 for a command-scoped Nix feature override and QEMU TCG fallback; it does not
 change the global Nix configuration.
 
+The dated ARM result, resolved compatibility issues, and evidence boundary are
+recorded in
+[docs/feasibility-result-2026-07-26.md](docs/feasibility-result-2026-07-26.md).
+
 ## Independence
 
 The project is not an official NixOS or Fediversity project. Its outputs are
